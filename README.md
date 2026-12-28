@@ -16,6 +16,7 @@ Here are some ideas to get you started:
 --> 
 ## |☆ Bucky |☆ Stair | ☆ nicknames welcome 
 <img src="https://kommodo.ai/i/XpQnJo4Yi3xaAScH01Hu">
+
 ### To be noted...
 - ☆ pronouns: any! while masculine terms are greatly appreciated 😽
 - ☆ i have anxiety and it affects me daily! & i do not understand tones very well. please interact carefully if not close !!
