@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 --> 
 ## |☆ Bucky |☆ Stair | ☆ nicknames welcome 
-<img src="https://kommodo.ai/i/XpQnJo4Yi3xaAScH01Hu">
+<img src="https://i.postimg.cc/RF9MMBvF/254b169a50071b6d3d56aed27aa077e9.webp">
 
 ### To be noted...
 - ☆ pronouns: any! while masculine terms are greatly appreciated 😽
