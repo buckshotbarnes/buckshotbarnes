@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 ### To be noted...
 - ☆ pronouns: any! while masculine terms are greatly appreciated 😽
 - ☆ i have anxiety and it affects me daily! & i do not understand tones very well. please interact carefully if not close !!
-- ~☆ can be seen with my friends Ortho, Scar, Ash and more sweeties not mentioned ♡
+- ~☆ can be seen with my friends Ortho, Scar, Ash , Hav and more sweeties not mentioned ♡
 ### get to know me !!!
  - ☆ fandoms: Marvel , DC , Star Wars , Avatar , Transformers
  - ~☆ music: I mainly listen to rock! and occasionally Lana Del Ray ♡ *feel free to ask for my playlists! i love to share music*
