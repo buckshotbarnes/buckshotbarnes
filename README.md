@@ -18,7 +18,9 @@ Here are some ideas to get you started:
 <img src="https://i.postimg.cc/RF9MMBvF/254b169a50071b6d3d56aed27aa077e9.webp">
 
 *「Im a lovesick fool」*
-
+             
+   `₊˚⊹♡ ## Ich weiß nicht, ob ich all das wert bin. ♡⊹˚₊`
+              
 ### 𝚃𝚘 𝚋𝚎 𝚗𝚘𝚝𝚎𝚍...
 - ☆ 𝚙𝚛𝚘𝚗𝚘𝚞𝚗𝚜: 𝚊𝚗𝚢! 𝚠𝚑𝚒𝚕𝚎 𝚖𝚊𝚜𝚌𝚞𝚕𝚒𝚗𝚎 𝚝𝚎𝚛𝚖𝚜 𝚊𝚛𝚎 𝚐𝚛𝚎𝚊𝚝𝚕𝚢 𝚊𝚙𝚙𝚛𝚎𝚌𝚒𝚊𝚝𝚎𝚍 😽
 - ☆ 𝚒 𝚑𝚊𝚟𝚎 𝚊𝚗𝚡𝚒𝚎𝚝𝚢 𝚊𝚗𝚍 𝚒𝚝 𝚊𝚏𝚏𝚎𝚌𝚝𝚜 𝚖𝚎 𝚍𝚊𝚒𝚕𝚢! & 𝚒 𝚍𝚘 𝚗𝚘𝚝 𝚞𝚗𝚍𝚎𝚛𝚜𝚝𝚊𝚗𝚍 𝚝𝚘𝚗𝚎𝚜 𝚟𝚎𝚛𝚢 𝚠𝚎𝚕𝚕. 𝚙𝚕𝚎𝚊𝚜𝚎 𝚒𝚗𝚝𝚎𝚛𝚊𝚌𝚝 𝚌𝚊𝚛𝚎𝚏𝚞𝚕𝚕𝚢 𝚒𝚏 𝚗𝚘𝚝 𝚌𝚕𝚘𝚜𝚎 !!
